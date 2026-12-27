@@ -2,7 +2,7 @@
 
 A web app that predicts a student's final maths marks (out of 20).
 
-**Live demo:** PASTE_APP_LINK_HERE
+**Live demo:** https://student-performance-predictor-u9ghzbufuyuddhntjwd87v.streamlit.app/
 
 ## Dataset
 [Student Performance, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/320/student+performance) (395 students)
