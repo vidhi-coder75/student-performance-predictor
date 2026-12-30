@@ -12,6 +12,10 @@ A web app that predicts a student's final maths marks (out of 20).
 - Inputs: study time, past failures, absences, period 1 and period 2 marks
 - Split: 80% training, 20% testing
 
+## Future Improvements
+- Add model evaluation metrics (MAE, RMSE, R² score) to the README.
+- Includes visualizations for feature importance and prediction trends. 
+
 ## Results
 - MAE: 1.05 marks
 - R2: 0.87
